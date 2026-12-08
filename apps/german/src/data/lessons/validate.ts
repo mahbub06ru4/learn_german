@@ -40,7 +40,7 @@ export function validateLessons(lessons = LESSONS): string[] {
       const sep = v.pos === 'verb' ? SEP.find((p) => v.de.startsWith(p) && v.de.length > p.length + 3) : undefined;
       if (sep) {
         const plain = norm(v.example.de);
-        if (!plain.includes(sep) || !plain.includes(stemOf(v.de.slice(sep.length), 'verb'))) e.push(`${v.id}: example does not use the separable verb`);
+        if (!plain.includes(sep) || !plain.includes(norm(stemOf(v.de.slice(sep.length), 'verb')))) e.push(`${v.id}: example does not use the separable verb`);
       } else {
         // Irregular verbs may appear in a form listed in v.forms (kann, gegangen, ist geflogen).
         const formWords = v.pos === 'verb' ? v.forms.split(/[ ,;]+/).filter((w) => w.length > 2 && !PRON.has(w)).map(norm) : [];

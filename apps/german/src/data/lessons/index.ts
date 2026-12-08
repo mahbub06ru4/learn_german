@@ -17,8 +17,14 @@ import { l17 } from './l17';
 import { l18 } from './l18';
 import { l19 } from './l19';
 import { l20 } from './l20';
+import { l21 } from './l21';
+import { l22 } from './l22';
+import { l23 } from './l23';
+import { l24 } from './l24';
+import { l25 } from './l25';
+import { l26 } from './l26';
 
-export const LESSONS: Lesson[] = [l03, l04, l05, l06, l07, l08, l09, l10, l11, l12, l13, l14, l15, l16, l17, l18, l19, l20];
+export const LESSONS: Lesson[] = [l03, l04, l05, l06, l07, l08, l09, l10, l11, l12, l13, l14, l15, l16, l17, l18, l19, l20, l21, l22, l23, l24, l25, l26];
 export const lessonByUnit = (n: number) => LESSONS.find((l) => l.unit === n);
 export const ALL_VOCAB = LESSONS.flatMap((l) => l.vocabulary);
 export const ALL_GRAMMAR = LESSONS.flatMap((l) => l.grammar);
