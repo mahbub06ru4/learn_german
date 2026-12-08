@@ -1,0 +1,44 @@
+import type { Lesson } from './types';
+import { grammar, mcq, vocab } from './build';
+
+const U = 'l29';
+export const l29: Lesson = {
+  id: U, unit: 29,
+  objectives: ["জিনিস কোথায় আছে আর কোথায় রাখছি বলতে পারব।", "Wechselpräpositionen-এ wo (Dativ) আর wohin (Akkusativ) পার্থক্য করতে পারব।", "stellen/stehen, legen/liegen ঠিকভাবে ব্যবহার করতে পারব।"],
+  vocabulary: [
+    vocab(U, 1, "der Umzug", "die Umzüge", "ডেয়ার উমৎসুক", 'noun', "বাসা বদল", "move (house)", "housing", ["Der Umzug ist am Samstag.", "বাসা বদল শনিবার।", "The move is on Saturday."]),
+    vocab(U, 2, "umziehen", "ich ziehe um", "উমৎসিয়েন", 'verb', "বাসা বদলানো", "to move house", "housing", ["Wir ziehen nächsten Monat um.", "আমরা আগামী মাসে বাসা বদলাব।", "We are moving next month."]),
+    vocab(U, 3, "der Karton", "die Kartons", "ডেয়ার কার্টন", 'noun', "কার্টন, বাক্স", "cardboard box", "housing", ["Die Bücher sind im Karton.", "বইগুলো কার্টনে।", "The books are in the box."]),
+    vocab(U, 4, "stellen", "ich stelle", "শটেলেন", 'verb', "(খাড়া করে) রাখা", "to put (upright)", "housing", ["Ich stelle den Tisch ans Fenster.", "আমি টেবিলটা জানালার পাশে রাখছি।", "I am putting the table by the window."]),
+    vocab(U, 5, "stehen", "es steht; hat gestanden", "শটেয়েন", 'verb', "(খাড়া) থাকা", "to stand, be (upright)", "housing", ["Der Schrank steht im Schlafzimmer.", "আলমারিটা শোবার ঘরে আছে।", "The wardrobe is in the bedroom."]),
+    vocab(U, 6, "legen", "ich lege", "লেগেন", 'verb', "(শুইয়ে) রাখা", "to lay, put (flat)", "housing", ["Leg die Bücher auf den Tisch.", "বইগুলো টেবিলের ওপর রাখো।", "Put the books on the table."]),
+    vocab(U, 7, "liegen", "es liegt; hat gelegen", "লিগেন", 'verb', "(শুয়ে) থাকা", "to lie, be (flat)", "housing", ["Der Teppich liegt im Wohnzimmer.", "কার্পেটটা বসার ঘরে আছে।", "The rug is in the living room."]),
+    vocab(U, 8, "hängen", "ich hänge", "হেংগেন", 'verb', "ঝোলানো / ঝুলে থাকা", "to hang", "housing", ["Das Bild hängt an der Wand.", "ছবিটা দেয়ালে ঝুলছে।", "The picture is hanging on the wall."]),
+    vocab(U, 9, "die Wand", "die Wände", "ডি ভান্ট", 'noun', "দেয়াল", "wall", "housing", ["Die Wand ist weiß.", "দেয়ালটা সাদা।", "The wall is white."]),
+    vocab(U, 10, "das Regal", "die Regale", "ডাস রেগাল", 'noun', "তাক", "shelf", "furniture", ["Das Regal steht neben der Tür.", "তাকটা দরজার পাশে।", "The shelf is next to the door."]),
+  ],
+  grammar: [
+    grammar(U, 1, { name: "Wechselpräpositionen: wo? / wohin?", form: "in, an, auf, über, unter, vor, hinter, neben, zwischen: wo? → Dativ (im Zimmer) / wohin? → Akkusativ (ins Zimmer)", bn: "এই নয়টি preposition দুই কারক নেয়। অবস্থান (কোথায়? wo?) হলে Dativ: Das Buch liegt auf dem Tisch। দিক বা গতি (কোথায় রাখছি? wohin?) হলে Akkusativ: Ich lege das Buch auf den Tisch।", en: "These nine prepositions take two cases: position (wo?) → dative; movement or direction (wohin?) → accusative.", whenToUse: "Describing where things are and where you put them.",
+      examples: [{ de: "Ich hänge das Bild an die Wand.", bn: "আমি ছবিটা দেয়ালে ঝোলাচ্ছি।", en: "I am hanging the picture on the wall.", kind: 'positive' }, { de: "Der Schlüssel liegt nicht auf dem Tisch.", bn: "চাবিটা টেবিলের ওপর নেই।", en: "The key is not on the table.", kind: 'negative' }, { de: "Wohin stellen wir das Sofa?", bn: "সোফাটা কোথায় রাখব?", en: "Where shall we put the sofa?", kind: 'question' }],
+      commonMistakes: ["গতি বোঝাতে Dativ: Ich lege das Buch auf dem Tisch", "in das-এর ছোট রূপ ins ভুলে যাওয়া"] }),
+    grammar(U, 2, { name: "stellen/stehen, legen/liegen", form: "stellen + Akk. (wohin?) → stehen + Dat. (wo?); legen + Akk. → liegen + Dat.; hängen: beides", bn: "রাখার ক্রিয়া (stellen, legen) দিক বোঝায়, তাই Akkusativ; থাকার ক্রিয়া (stehen, liegen) অবস্থান বোঝায়, তাই Dativ। খাড়া জিনিস (বোতল, আলমারি): stellen/stehen। শোয়ানো জিনিস (বই, ফোন, কার্পেট): legen/liegen।", en: "Action verbs (stellen, legen) take wohin + accusative; state verbs (stehen, liegen) take wo + dative. Upright things: stellen/stehen; flat things: legen/liegen.", whenToUse: "Moving house, tidying, describing a room.",
+      examples: [{ de: "Die Flasche steht im Kühlschrank.", bn: "বোতলটা ফ্রিজে আছে।", en: "The bottle is in the fridge.", kind: 'positive' }, { de: "Leg das Handy nicht aufs Bett!", bn: "ফোনটা বিছানায় রেখো না!", en: "Do not put the phone on the bed!", kind: 'negative' }, { de: "Wo liegen die Kartons?", bn: "কার্টনগুলো কোথায়?", en: "Where are the boxes?", kind: 'question' }],
+      commonMistakes: ["Das Buch steht auf dem Tisch (বই শোয়ানো থাকলে liegt)", "Ich liege das Buch (হবে lege)"] }),
+  ],
+  dialogues: [
+    { id: 'd1', title: "বাসা বদলের দিন", lines: [{ speaker: "Sumi", de: "Wohin stellen wir das Regal?", bn: "তাকটা কোথায় রাখব?", en: "Where shall we put the shelf?" }, { speaker: "Karim", de: "Stell es neben die Tür. Und die Bücher legen wir ins Regal.", bn: "দরজার পাশে রাখো। আর বইগুলো তাকে রাখব।", en: "Put it next to the door. And we will put the books on the shelf." }, { speaker: "Sumi", de: "Gut. Wo ist der Karton mit den Tellern?", bn: "ঠিক আছে। প্লেটের কার্টনটা কোথায়?", en: "OK. Where is the box with the plates?" }, { speaker: "Karim", de: "Der steht in der Küche, unter dem Fenster.", bn: "ওটা রান্নাঘরে, জানালার নিচে।", en: "It is in the kitchen, under the window." }] },
+    { id: 'd2', title: "কিছু খুঁজে না পাওয়া", lines: [{ speaker: "Nadia", de: "Ich finde meinen Schlüssel nicht!", bn: "আমি চাবি খুঁজে পাচ্ছি না!", en: "I cannot find my key!" }, { speaker: "Lena", de: "Liegt er auf dem Tisch?", bn: "টেবিলের ওপর আছে?", en: "Is it on the table?" }, { speaker: "Nadia", de: "Nein. Ich habe ihn gestern in die Jacke gesteckt.", bn: "না। গতকাল জ্যাকেটে রেখেছিলাম।", en: "No. I put it in my jacket yesterday." }, { speaker: "Lena", de: "Und die Jacke hängt im Flur!", bn: "আর জ্যাকেটটা করিডোরে ঝুলছে!", en: "And the jacket is hanging in the hall!" }] },
+  ],
+  questions: [
+    mcq(U, 1, 'grammar', "two-way", "Complete: Ich lege das Buch auf ___ Tisch.", ["den", "dem", "der", "das"], 0, "legen = দিক (wohin) → Akkusativ: den।", "legen = direction → accusative: den."),
+    mcq(U, 2, 'grammar', "two-way", "Complete: Das Buch liegt auf ___ Tisch.", ["dem", "den", "der", "das"], 0, "liegen = অবস্থান (wo) → Dativ: dem।", "liegen = position → dative: dem."),
+    mcq(U, 3, 'grammar', "stellen-stehen", "Complete: Die Lampe ___ neben dem Bett.", ["steht", "stellt", "legt", "liegt hin"], 0, "অবস্থান, খাড়া জিনিস: steht।", "Position, upright: steht."),
+    mcq(U, 4, 'grammar', "two-way", "Complete: Wir gehen ___ Wohnzimmer.", ["ins", "im", "in dem", "in die"], 0, "গতি (wohin), das Wohnzimmer → in das = ins।", "Movement: ins."),
+    mcq(U, 5, 'vocabulary', "housing", "\"umziehen\" (with a house) means:", ["to move house", "to tidy up", "to rent", "to sell"], 0, "umziehen = বাসা বদলানো।", "umziehen means to move house."),
+    mcq(U, 6, 'vocabulary', "housing", "\"das Regal\" is:", ["a shelf", "a rule", "a rug", "a box"], 0, "Regal = তাক।", "Regal is a shelf."),
+    mcq(U, 7, 'reading', "instructions", "Read: \"Bitte die Kartons mit „Küche“ in die Küche stellen. Die Matratzen ins Schlafzimmer legen. Nichts in den Flur stellen!\" Where must nothing go?", ["in the hallway", "in the kitchen", "in the bedroom", "on the mattresses"], 0, "Nichts in den Flur stellen = করিডোরে কিছু রাখা যাবে না।", "Nothing in the hallway."),
+    mcq(U, 8, 'reading', "instructions", "Same note: where do the mattresses go?", ["into the bedroom", "into the kitchen", "into the hall", "onto the balcony"], 0, "Matratzen ins Schlafzimmer = শোবার ঘরে।", "Into the bedroom."),
+  ],
+  writing: { id: `${U}-w`, taskBn: "বাসা বদলের দিন একজন বন্ধু সাহায্য করতে আসবে, কিন্তু আপনি থাকবেন না। তাকে লিখে জানান কোন জিনিস কোথায় রাখতে হবে (কমপক্ষে চারটি)।", taskEn: "A friend is helping you move but you will not be there. Write where to put things (at least four items).", minWords: 35, maxWords: 70, usefulPhrases: ["Stell bitte ... in ...", "Leg ... auf ...", "Häng ... an ...", "Danke für deine Hilfe!"], model: "Hallo Tom,\nvielen Dank für deine Hilfe! Stell bitte den Tisch in die Küche, unter das Fenster. Das Sofa kommt ins Wohnzimmer, an die Wand. Leg die Bücher ins Regal und häng den Spiegel ins Bad. Die Kartons mit Kleidern stell bitte ins Schlafzimmer.\nBis heute Abend!\nNadia", checklist: ["দিক বোঝাতে Akkusativ ব্যবহার করেছি", "stellen/legen/hängen ঠিক বেছেছি", "ins/in die ঠিক"] },
+  speaking: { id: `${U}-s`, promptDe: "Beschreiben Sie Ihr Zimmer: Was steht, liegt oder hängt wo?", promptBn: "আপনার ঘরের বর্ণনা দিন: কোন জিনিস কোথায় দাঁড়ানো, শোয়ানো বা ঝোলানো আছে?", sample: "In meinem Zimmer steht das Bett an der Wand. Neben dem Bett steht ein kleiner Tisch. Auf dem Tisch liegt mein Handy. Über dem Bett hängt ein Bild von meiner Familie.", checklist: ["অবস্থানে Dativ বলেছি", "stehen/liegen/hängen ঠিক", "কমপক্ষে চারটি জিনিস"] },
+};
