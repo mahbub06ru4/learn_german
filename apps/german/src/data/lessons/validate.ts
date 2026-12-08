@@ -6,7 +6,7 @@ const DE = /^[A-Za-zÄÖÜäöüßéÉ0-9 \n.,;:!?'"„“‚‘()\-–…/%€&
 const BN = /[ঀ-৿]/;
 /** Lower case, umlauts folded (ä → a), so that fängt matches fangen. */
 const norm = (s: string) => s.toLowerCase().replace(/[äöü]/g, (c) => ({ ä: 'a', ö: 'o', ü: 'u' })[c] ?? c);
-const SEP = ['zurück', 'fern', 'auf', 'ein', 'aus', 'mit', 'vor', 'weg', 'los', 'nach', 'teil', 'an', 'ab', 'zu'];
+const SEP = ['zusammen', 'zurück', 'fern', 'auf', 'ein', 'aus', 'mit', 'vor', 'weg', 'los', 'nach', 'teil', 'an', 'ab', 'zu'];
 const PRON = new Set(['ich', 'du', 'er', 'sie', 'es', 'wir', 'ihr', 'Sie', 'hat', 'ist', 'sind', 'hat']);
 const POS = new Set(['noun', 'verb', 'adjective', 'phrase', 'other']);
 
