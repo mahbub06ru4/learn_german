@@ -2,7 +2,7 @@ import { planLesson } from '../curriculum/plan';
 import { LESSONS } from './index';
 
 /** German text: Latin letters, umlauts, ß, digits and normal punctuation. No Bangla characters (such as ।). */
-const DE = /^[A-Za-zÄÖÜäöüßéÉ0-9 \n.,;:!?'"„“‚‘()\-–…/%€&+]+$/;
+const DE = /^[A-Za-zÄÖÜäöüßéÉ0-9 \n.,;:!?'"„“‚‘()\-–…/%€&+§]+$/;
 const BN = /[ঀ-৿]/;
 /** Lower case, umlauts folded (ä → a), so that fängt matches fangen. */
 const norm = (s: string) => s.toLowerCase().replace(/[äöü]/g, (c) => ({ ä: 'a', ö: 'o', ü: 'u' })[c] ?? c);
