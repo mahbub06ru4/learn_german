@@ -51,7 +51,7 @@ export function GrammarPage() {
     <div className="mx-auto max-w-4xl space-y-4">
       <header className="space-y-2">
         <h1 className="text-2xl font-bold">Grammar</h1>
-        <p className="text-muted-foreground">{ALL_GRAMMAR.length} grammar points from the lessons written so far. They are our own selection and explanation, ordered after our A1 to B1 plan (not an official JLPT list).</p>
+        <p className="text-muted-foreground">{ALL_GRAMMAR.length} grammar points from the lessons written so far. They are our own selection and explanation, ordered after our A1 to B1 plan (not an official Goethe list).</p>
         <Badge>Draft, needs review</Badge>
       </header>
       <ul className="space-y-3">

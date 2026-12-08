@@ -31,7 +31,7 @@ export function WeeklyPage() {
                 {Array.from({ length: WEEKS }, (_, k) => k + 1).map((n) => <option key={n} value={n}>Week {n} (month {Math.ceil(n / 4)})</option>)}
               </select>
             </label>
-            <p className="text-sm">Covers plan days {w.from} to {w.to}: {span(set.lessons.map((l) => l.unit))}.{set.padded ? (set.questions.length < WEEKLY_SIZE ? ' This week has few lesson questions, so the test is shorter.' : ' This week has few new lesson questions, so some questions come from earlier lessons or the kana taught so far.') : ''} {set.questions.length} questions.</p>
+            <p className="text-sm">Covers plan days {w.from} to {w.to}: {span(set.lessons.map((l) => l.unit))}.{set.padded ? (set.questions.length < WEEKLY_SIZE ? ' This week has few lesson questions, so the test is shorter.' : ' This week has few new lesson questions, so some questions come from earlier lessons or the alphabet page.') : ''} {set.questions.length} questions.</p>
             <button type="button" className={startBtn} onClick={() => setGo(true)}>Start weekly test {week}</button>
           </Card>
         )}
@@ -74,7 +74,7 @@ export function ExamPage() {
     <div className="mx-auto max-w-3xl space-y-4">
       <header className="space-y-2">
         <h1 className="text-2xl font-bold">Practice exam</h1>
-        <p className="text-muted-foreground">A timed mixed paper: {EXAM_SIZE} questions in {EXAM_MINUTES} minutes (6 vocabulary, 8 grammar, 6 reading), drawn from the {LESSONS.length} written lessons. This is our own format, not the JLPT or JFT-Basic format; those simulators are on their own pages.</p>
+        <p className="text-muted-foreground">A timed mixed paper: {EXAM_SIZE} questions in {EXAM_MINUTES} minutes (6 vocabulary, 8 grammar, 6 reading), drawn from the {LESSONS.length} written lessons. This is our own format, not the Goethe exam format; the Goethe Exams page shows the real structure.</p>
         <Badge>Draft, needs review</Badge>
       </header>
       <Card role="note" aria-label="About these questions" className="space-y-1 text-sm">
