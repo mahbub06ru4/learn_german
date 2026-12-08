@@ -35,8 +35,14 @@ import { l35 } from './l35';
 import { l36 } from './l36';
 import { l37 } from './l37';
 import { l38 } from './l38';
+import { l39 } from './l39';
+import { l40 } from './l40';
+import { l41 } from './l41';
+import { l42 } from './l42';
+import { l43 } from './l43';
+import { l44 } from './l44';
 
-export const LESSONS: Lesson[] = [l03, l04, l05, l06, l07, l08, l09, l10, l11, l12, l13, l14, l15, l16, l17, l18, l19, l20, l21, l22, l23, l24, l25, l26, l27, l28, l29, l30, l31, l32, l33, l34, l35, l36, l37, l38];
+export const LESSONS: Lesson[] = [l03, l04, l05, l06, l07, l08, l09, l10, l11, l12, l13, l14, l15, l16, l17, l18, l19, l20, l21, l22, l23, l24, l25, l26, l27, l28, l29, l30, l31, l32, l33, l34, l35, l36, l37, l38, l39, l40, l41, l42, l43, l44];
 export const lessonByUnit = (n: number) => LESSONS.find((l) => l.unit === n);
 export const ALL_VOCAB = LESSONS.flatMap((l) => l.vocabulary);
 export const ALL_GRAMMAR = LESSONS.flatMap((l) => l.grammar);
